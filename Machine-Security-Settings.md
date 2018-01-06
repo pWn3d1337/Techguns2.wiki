@@ -15,9 +15,6 @@ If FTBUtilities ([link to mod](https://minecraft.curseforge.com/projects/ftb-uti
 ### Private
 Only the owner of the machine, this is the player who places it, can open the gui.
 
-### Updating, unowned machines.
-Machines placed before the update (beta 1.1.0) are UNOWNED, this means they are public and nobody can change the privacy setting. Replace the machine to set an owner.
-
 # Turrets
 Turrets use the security setting, to determine if a player should be attacked.
 If FTBU is not installed, turrets don't attack players, because all players are considered as friends.
