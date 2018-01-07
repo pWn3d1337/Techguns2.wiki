@@ -9,6 +9,9 @@
 * Damage system is reworked, damage formula is like the new vanilla formula. Damage Types still exist, and armors have different armor values against types
 * Armor-penetration is now anti-toughness.
 
+# Turrets
+* Turrets can now be places upside down, hanging from the ceiling.
+
 # Techguns Inventory
 * new Slot: Hands
 * two additional slots for ammo
