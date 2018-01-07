@@ -3,9 +3,7 @@
 * improvements in effects/visual and faster bullets. Bullet speed is now a stat that is different per gun. 
 * new Weapons
 * new Tool
-* ammo types
-
-some guns can load incendiary rounds. More types to come in the future.
+* ammo types: some guns can load incendiary rounds. More types to come in the future.
 
 # Armor
 * Damage system is reworked, damage formula is like the new vanilla formula. Damage Types still exist, and armors have different armor values against types
