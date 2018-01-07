@@ -1,5 +1,5 @@
 ## Essential
-Minecraft Forge
+[Minecraft Forge](http://files.minecraftforge.net/)
 
 ## Strongly Recommended
 _Not required to launch, but missing out features without_
