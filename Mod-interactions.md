@@ -10,6 +10,8 @@ Required to have chisel blocks in worldgen structures and CTM is required so tec
 
 * Something that Generates Forge Energy
 
+Forge Energy is pretty much RF merged into forge, most thing generating RF will be compatible with FE.
+
 Power requirement can be disabled in config though if you absolutely don't want it.
 
 * Just Enough Items ([JEI](https://minecraft.curseforge.com/projects/jei))
