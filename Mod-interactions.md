@@ -1,5 +1,5 @@
 ## Essential
-[Minecraft Forge](http://files.minecraftforge.net/)
+* [Minecraft Forge](http://files.minecraftforge.net/)
 
 ## Incompatibilities
 * Eleccore has conflicting ASM and will stop 3d items from Techguns to render correctly in JEI.
