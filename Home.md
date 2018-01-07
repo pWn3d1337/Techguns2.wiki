@@ -42,7 +42,3 @@ Albedo is a lighting library that allows to use dynamic point lights in Minecraf
 * [CraftTweaker](https://minecraft.curseforge.com/projects/crafttweaker)
 
 Allows customization of recipes and more. Techguns 2 supports adding/removing machine recipes. Weapon and armor stats can also be customized trough crafttweaker. TODO: <_Add Description Page for CraftTweaker interaction_>
-
-## [Changes To 1.7](https://github.com/pWn3d1337/Techguns2/wiki/Major-differences-to-1.7)
-
-
