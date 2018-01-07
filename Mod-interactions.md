@@ -5,12 +5,15 @@
 _Not required to launch, but missing out features without_
 
 * [Chisel](https://minecraft.curseforge.com/projects/chisel/files) & [CTM](https://minecraft.curseforge.com/projects/ctm) 
+
 Required to have chisel blocks in worldgen structures and CTM is required so techguns blocks can have connected textures.
 
 * Something that Generates Forge Energy
+
 Power requirement can be disabled in config though if you absolutely don't want it.
 
 * Just Enough Items ([JEI](https://minecraft.curseforge.com/projects/jei))
+
 Needed to view all recipes including machines ingame
 
 ## Optional Interactions
