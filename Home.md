@@ -1,39 +1,8 @@
 Welcome to the Techguns2 wiki!
 
+Techguns2 is the 1.12.2 version of Techguns. A lot of features from the 1.7.10 version have been ported over. Some new stuff got added.
+
 # Mod Interactions
+[Mod Interactions](https://github.com/pWn3d1337/Techguns2/wiki/Mod-interactions)
 
-## Essential
-[Minecraft Forge](http://files.minecraftforge.net/)
-
-## Strongly Recommended
-_Not required to launch, but missing out features without_
-
-* [Chisel](https://minecraft.curseforge.com/projects/chisel/files) & [CTM](https://minecraft.curseforge.com/projects/ctm) 
-
-Required to have chisel blocks in worldgen structures and CTM is required so techguns blocks can have connected textures.
-
-* Something that Generates Forge Energy
-
-Forge Energy is pretty much RF merged into forge, most thing generating RF will be compatible with FE.
-
-Power requirement can be disabled in config though if you absolutely don't want it.
-
-* Just Enough Items ([JEI](https://minecraft.curseforge.com/projects/jei))
-
-Needed to view all recipes including machines ingame
-
-## Optional Interactions
-
-* FTB-Utilities ([FTBU](https://minecraft.curseforge.com/projects/ftb-utilities))
-
-Used by turrets and machines to determine friends with FTBU's team system.
-!FTBU requires [FTBLib](https://minecraft.curseforge.com/projects/ftblib)!
-Recommended when playing on a server with multiple people, not needed in singleplayer.
-
-* [Albedo](https://minecraft.curseforge.com/projects/albedo)
-
-Albedo is a lighting library that allows to use dynamic point lights in Minecraft. Techguns 2 supports this. Most guns and explosions create lights. !Might also cause slight rendering bugs sometimes! Clientside choice.
-
-* [CraftTweaker](https://minecraft.curseforge.com/projects/crafttweaker)
-
-Allows customization of recipes and more. Techguns 2 supports adding/removing machine recipes. Weapon and armor stats can also be customized trough crafttweaker. TODO: <_Add Description Page for CraftTweaker interaction_>
+# Changes to 1.7
