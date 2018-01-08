@@ -26,7 +26,9 @@ Forge Energy is pretty much RF merged into forge, most things generating RF will
 
 Power requirement can be disabled in config though if you absolutely don't want it.
 
-* A mod that adds fluid pipes, without you won't be able to use craft all stuff survival mode.
+* A mod that adds fluid pipes 
+
+without you won't be able to use craft all stuff survival mode.
 
 * Just Enough Items ([JEI](https://minecraft.curseforge.com/projects/jei))
 
