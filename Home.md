@@ -5,7 +5,7 @@ Techguns2 is the 1.12.2 version of Techguns. A lot of features from the 1.7.10 v
 Techguns does not require other mods besides forge to start anymore, but please read the section about Mod interactions below.
 
 ## Discord Server
-[Join](https://discord.gg/ztbsK6V)
+**https://discord.gg/ztbsK6V**
 
 ## [Changes to 1.7](https://github.com/pWn3d1337/Techguns2/wiki/Major-differences-to-1.7)
 ## Mod Interactions
