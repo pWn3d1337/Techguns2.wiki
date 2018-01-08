@@ -28,7 +28,7 @@ Power requirement can be disabled in config though if you absolutely don't want 
 
 * A mod that adds fluid pipes 
 
-without you won't be able to use craft all stuff survival mode.
+without you won't be able to craft all stuff survival mode.
 
 * Just Enough Items ([JEI](https://minecraft.curseforge.com/projects/jei))
 
