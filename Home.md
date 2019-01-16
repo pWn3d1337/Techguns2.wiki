@@ -36,7 +36,7 @@ Power requirement can be disabled in config though if you absolutely don't want 
 
 without you won't be able to craft all stuff survival mode.
 
-* Just Enough Items ([JEI](https://minecraft.curseforge.com/projects/jei))
+* [Just Enough Items (Jei)](https://minecraft.curseforge.com/projects/jei)
 
 Needed to view all recipes including machines ingame
 
