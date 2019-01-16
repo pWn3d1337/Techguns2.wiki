@@ -1,10 +1,10 @@
 # Important Informations
 
-Techguns2 is the 1.12.2 version of Techguns. A lot of features from the 1.7.10 version have been ported over. Some new stuff got added.
+Techguns2 is the Minecraft 1.12 version of Techguns. A lot of features from the 1.7.10 version have been ported over. Some new stuff got added.
 
 Techguns does not require other mods besides forge to start anymore, but please read the section about Mod interactions below.
 
-From version 2.0.1.2 Techguns has an ingame manual if [Patchouli](https://minecraft.curseforge.com/projects/patchouli) is installed!
+From version 2.0.1.2 forward Techguns has an ingame manual if [Patchouli](https://minecraft.curseforge.com/projects/patchouli) is installed!
 
 ## Discord Server
 **https://discord.gg/ztbsK6V**
