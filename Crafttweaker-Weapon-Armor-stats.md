@@ -6,7 +6,7 @@
 `GunStats.setWeaponStat("handcannon","DAMAGE",1);`  
 
 **Guns list:**  
-_ak47, alienblaster, as50, aug, biogun, blasterrifle, chainsaw, combatknife, combatknife, combatshotgun, crowbar, crowbar, flamethrower, fraggrenade, gaussrifle, gaussrifle, goldenrevolver, grenadelauncher, grimreaper, handcannon, handgun, lasergun, lmg, m4, m4_infiltrator, mac10, mibgun, minigun, miningdrill, netherblaster, nucleardeathray, pdw, pistol, powerhammer, pulserifle, revolver, rocketlauncher, sawedoff, scar, scatterbeamrifle, sonicshotgun, stielgranate, teslagun, tfg, tfg, thompson, vector_
+_ak47, alienblaster, as50, aug, biogun, blasterrifle, chainsaw, combatknife, combatknife, combatshotgun, crowbar, crowbar, flamethrower, fraggrenade, gaussrifle, gaussrifle, goldenrevolver, grenadelauncher, grimreaper, handcannon, handgun, lasergun, lmg, m4, m4_infiltrator, mac10, mibgun, minigun, miningdrill, netherblaster, nucleardeathray, pdw, pistol, powerhammer, pulserifle, revolver, rocketlauncher, sawedoff, scar, scatterbeamrifle, sonicshotgun, stielgranate, teslagun, tfg, thompson, vector_
 
 **Weapons defined in code**: https://github.com/pWn3d1337/Techguns2/blob/master/src/main/java/techguns/TGuns.java#L231-L300
 
