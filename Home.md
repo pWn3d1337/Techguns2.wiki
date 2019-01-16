@@ -11,6 +11,7 @@ Techguns does not require other mods besides forge to start anymore, but please 
 ## Mod Interactions
 ### Essential
 * [Minecraft Forge](http://files.minecraftforge.net/)
+Techguns 2.0.1.2 requires build 2807+
 
 ### Incompatibilities
 * Eleccore has conflicting ASM and will stop 3d items from Techguns to render correctly in JEI.
