@@ -1,0 +1,1 @@
+All machines from techguns support adding/removing recipes with crafttweaker. (If it does not work make sure you have Techguns version 2.0.1.2 or newer)
