@@ -38,6 +38,10 @@ without you won't be able to craft all stuff survival mode.
 
 Needed to view all recipes including machines ingame
 
+* [Patchouli](https://minecraft.curseforge.com/projects/patchouli)
+
+If Patchouli is installed, techguns has an ingame manual as of version 2.0.1.2. The Manual is still WIP but should cover the basics.
+
 ### Optional Interactions
 
 * FTB-Utilities ([FTBU](https://minecraft.curseforge.com/projects/ftb-utilities))
@@ -53,7 +57,3 @@ Albedo is a lighting library that allows to use dynamic point lights in Minecraf
 * [CraftTweaker](https://minecraft.curseforge.com/projects/crafttweaker)
 
 Allows customization of recipes and more. Techguns 2 supports adding/removing machine recipes. Weapon and armor stats can also be customized trough crafttweaker. TODO: <_Add Description Page for CraftTweaker interaction_>
-
-* [Patchouli](https://minecraft.curseforge.com/projects/patchouli)
-
-If Patchouli is installed, techguns has an ingame manual as of version 2.0.1.2. The Manual is still WIP but should cover the basics.
