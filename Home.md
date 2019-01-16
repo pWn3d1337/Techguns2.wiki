@@ -10,7 +10,7 @@ Techguns does not require other mods besides forge to start anymore, but please 
 ## [Changes to 1.7](https://github.com/pWn3d1337/Techguns2/wiki/Major-differences-to-1.7)
 ## Mod Interactions
 ### Essential
-* [Minecraft Forge](http://files.minecraftforge.net/)
+* [Minecraft Forge](http://files.minecraftforge.net/)  
 Techguns 2.0.1.2 requires build 2807+
 
 ### Incompatibilities
