@@ -35,6 +35,8 @@ https://github.com/pWn3d1337/Techguns2/blob/master/src/main/java/techguns/items/
 **Armor material example:**  
 `ArmorStats.setMaterialArmorValue("T1_COMBAT", "PHYSICAL", 24.0);`  
 
+Techguns Armors use an own absorb formula (the one from 1.7). 24 is maximum armor rating with 96% reduction.
+
 **Materials list:**  
 https://github.com/pWn3d1337/Techguns2/blob/master/src/main/java/techguns/TGArmors.java#L44-L67
 
