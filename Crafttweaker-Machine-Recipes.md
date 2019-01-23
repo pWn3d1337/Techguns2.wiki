@@ -60,7 +60,7 @@ All methods annotated with @ZenMethod can be called from crafttweaker scripts.
 
 //outputs must be defined as array for ReactionChamber  
 `var outputs = [<minecraft:log>] as IItemStack[];`  
-`ReactionChamber.addRecipe("planks",<minecraft:planks>,<liquid:water>,outputs,<techguns:itemshared:98>,5, 3, 7, 2, 4, 1000,0.0, "EXPLOSION_LOW", 25000);`
+`ReactionChamber.addRecipe("planks",<minecraft:planks>,<liquid:water>,outputs,<techguns:itemshared:104>,5, 3, 7, 2, 4, 1000,0.0, "EXPLOSION_LOW", 25000);`
 
 // remove recipe for specific inputs  
 `ReactionChamber.removeRecipe(<minecraft:nether_star>, <liquid:ender>);`
