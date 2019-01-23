@@ -1,6 +1,6 @@
 From version 2.0.1.3 onwards Ore cluster can be manipulated with crafttweaker
 
-imports:
+imports:  
 `import mods.techguns.OreCluster;`
 
 
