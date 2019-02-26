@@ -46,7 +46,7 @@ All methods annotated with @ZenMethod can be called from crafttweaker scripts.
 `ChemLab.addRecipe(<minecraft:gunpowder>*5,2,<minecraft:dirt>,0,<liquid:lava>*250,false,null,<liquid:water>*1000,17);`
 
 `ChemLab.addRecipe(<minecraft:redstone>*5,2,"logWood",1,<liquid:lava>*250,false,<minecraft:coal>*7,<liquid:water>*0,17);`
-//note: crafttweaker does not like a null fluid stack here, so passing <liquid:water>*0 (or any other liquid with amount 0 can be used instead). A liquid with amount 0 will be set to null in the recipe.
+// _NOTE: crafttweaker does not like a null fluid stack here, so passing <liquid:water>*0 (or any other liquid with amount 0 can be used instead). A liquid with amount 0 will be set to null in the recipe.
 
 //remove recipes resulting in water in no item, remove recipes resulting in leather and no liquid    
 `ChemLab.removeRecipe(null,<liquid:water>);`  
