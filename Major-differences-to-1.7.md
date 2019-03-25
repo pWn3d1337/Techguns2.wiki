@@ -28,4 +28,4 @@
 * some not ported yet
 
 # Missing content
-* Ore Drills (portet since 2.0.1.3_pre1 pre-release https://github.com/pWn3d1337/Techguns2/releases)
+* Ore Drills (ported since 2.0.1.3_pre1 pre-release https://github.com/pWn3d1337/Techguns2/releases)
