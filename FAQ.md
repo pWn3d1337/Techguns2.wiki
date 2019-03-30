@@ -10,7 +10,7 @@ These are called ammo types and a weapon can be switched to another ammo type by
 There is a feature called 'safe mode' to stop block damage. When you hold a gun a small indicator in the bottom right corner shows either a red '!' or a green 'S'. 'S' means safemode is off and '!' it is on. Safe mode can be toggled with Keybind (default 'B') or in the Techguns inventory tab at one of the small buttons on the left.
 
 **Where is the config file?**
-Techguns has a config file that allows to change many things. Most settings have a comment that explains what they do. The config file path is "_YOUR MINECRAFT INSTALLATION MAIN FOLDER_/config/techguns.cfg". A few clientside settings (safe to change when playing with a modpack on a server) can be changed from the forge ingame config GUI. The other settings in the config should be the same as the server's.
+Techguns has a config file that allows to change many things. Most settings have a comment that explains what they do. The config file path is "_YOUR MINECRAFT INSTALLATION MAIN FOLDER_/config/techguns.cfg". A few clientside settings (safe to change when playing with a modpack on a server) can be changed from the forge ingame config GUI. The other settings in the config should be the same as the server.
 
 **How do I power Machines?**
 You can disable power requirement in the config file (see question above) or you use another mod that is compatible with FE (Forge Energy, which is usually compatible to RF). A few examples: Thermal Expansion, Immersive Engineering, EnderIO, Mekanism ... 
