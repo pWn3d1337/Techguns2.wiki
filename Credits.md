@@ -1,8 +1,8 @@
 # Development & Assets:
-**pWn3d**
-**St4lk3r**
+**pWn3d**  
+**St4lk3r**  
 
-## Additional Help:
+### Additional Help:
 
-**Cyber Rune**
+**Cyber Rune**  
 Worldgen Structures (Police Station, Survivors Hideout, Gas Station)
