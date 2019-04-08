@@ -3,7 +3,7 @@
 **How do I reload a gun?**
 Guns automatically reload when you try to shoot and it is empty or when you press the 'Force Reload' Keybinding which defaults to 'R'. If reloading does not work you have no valid ammo in your inventory or ammo inventory.
 
-**How to I use Incendiary Ammo or Nuclear Missile?**
+**How do I use Incendiary Ammo or Nuclear Missile?**
 These are called ammo types and a weapon can be switched to another ammo type by crafting the weapon and the target ammo. (Putting the weapon and magazine in 2x2 or 3x3 crafting grid, not trying to craft a new weapon). The weapon tooltip shows which is the current ammo it uses. Switching back to default ammo also works that way. The Tactical Nuke Missile can only by used by the 'Rocket Launcher', not by the 'Guided Missile Launcher' or 'Grim Reaper'.
 
 **My rockets don't destroy blocks?**
