@@ -14,4 +14,7 @@ Techguns has a config file that allows to change many things. Most settings have
 
 **How do I power Machines?**
 You can disable power requirement in the config file (see question above) or you use another mod that is compatible with FE (Forge Energy, which is usually compatible to RF). A few examples: Thermal Expansion, Immersive Engineering, EnderIO, Mekanism ... 
+
+**How does X work?**
+See the in-game manual (https://github.com/pWn3d1337/Techguns2/wiki/Ingame-Manual) or refer to information in this wiki.
  
