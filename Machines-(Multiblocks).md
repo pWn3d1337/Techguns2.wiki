@@ -62,3 +62,7 @@ During the reaction there are 2 horizontal progress bars. The green bar is calle
 When a recipe is finished, liquid is consumed, this value is individual per recipe and usually lower than the liquid level, so for example only 1 bucket is consumed, but 4 buckets of liquid must be in the chamber.
 
 Failure case: If the maximum time is reached before the required completion is needed, the input item is lost. There might be more severe consequences depending on the recipe like an explosion of the reaction chamber ;-).
+
+### OpenComputer support
+OpenComputer support has been added to the Reaction Chamber. (CURRENTLY ONLY IN DEV BUILDS!)
+[details](https://github.com/pWn3d1337/Techguns2/wiki/OpenComputers)
