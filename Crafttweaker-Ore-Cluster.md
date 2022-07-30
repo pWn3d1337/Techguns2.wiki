@@ -4,7 +4,7 @@ imports:
 `import mods.techguns.OreCluster;`
 
 
-for adding/removing ore there are 4 exposed functions: https://github.com/pWn3d1337/Techguns2/blob/master/src/main/java/techguns/plugins/crafttweaker/OreClusterTweaker.java#L25-L43
+for adding/removing ore there are 4 exposed functions: https://github.com/pWn3d1337/Techguns2/blob/master/src/main/java/techguns/plugins/crafttweaker/OreClusterTweaker.java#L25-L43  
  `OreCluster.addOre(String clustertype, IItemStack ore, int weight);`  
  `OreCluster.addFluid(String clustertype, ILiquidStack fluid, int weight);`  
  `OreCluster.removeOre(String clustertype, IItemStack ore);`  
