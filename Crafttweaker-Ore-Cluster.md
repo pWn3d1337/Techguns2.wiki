@@ -18,4 +18,4 @@ Examples:
 `OreCluster.addOre("COAL", <minecraft:planks>, 5);`
 
 For weight reference, see the default implementation:
-https://github.com/pWn3d1337/Techguns2/blob/master/src/main/java/techguns/TGOreClusters.java#L44-L86
+https://github.com/pWn3d1337/Techguns2/blob/master/src/main/java/techguns/TGOreClusters.java#L45-L86
