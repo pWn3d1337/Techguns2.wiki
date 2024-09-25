@@ -67,7 +67,7 @@ All methods annotated with @ZenMethod can be called from crafttweaker scripts.
 // remove recipe for specific inputs  
 `ReactionChamber.removeRecipe(<minecraft:nether_star>, <liquid:ender>);`
 
-//add recipe to Blastfurnace with 20 power per tick, taking 800 ticks in total    
+//add recipe to Blast Furnace with 20 power per tick, taking 800 ticks in total    
 //inputs can be `"Oredictname", amount` or an `<ItemStack>`, output must be an itemstack    
 `BlastFurnace.addRecipe("itemGunpowder", 1, <minecraft:planks>*1, <minecraft:diamond>, 20, 800);`    
   
